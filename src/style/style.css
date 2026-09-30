@@ -372,33 +372,33 @@ section {
 .hero-devpost-link::before {
   content: "";
   position: absolute;
-  width: 400px;
-  height: 400px;
-  background: rgba(112, 73, 159, 0.2);
-  mask-image: url("../assets/flower-outline.svg");
+  width: 350px;
+  height: 350px;
+  background: rgba(112, 73, 159, 0.3);
+  mask-image: url("../assets/widget-head.png");
   mask-repeat: no-repeat;
   mask-position: center;
   mask-size: contain;
-  -webkit-mask-image: url("../assets/flower-outline.svg");
+  -webkit-mask-image: url("../assets/widget-head.png");
   -webkit-mask-repeat: no-repeat;
   -webkit-mask-position: center;
   -webkit-mask-size: contain;
   z-index: -1;
   pointer-events: none;
-  left: 50%;
-  top: 60%;
-  transform: translate(-50%, -50%);
+  top: 40%;
+  transform: translatey(-50%);
 }
 
 .hero-devpost-link {
   grid-area: middle-left;
   position: relative;
   z-index: 1;
-  margin-left: 18vw;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 1rem;
+  padding-top: 50px;
+  left: 100%;
   width: min(520px, 100%);
   max-width: none;
   align-self: center;
@@ -1305,6 +1305,12 @@ body {
   animation-play-state: paused;
 }
 
+.team-group {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: stretch;
+}
+
 @keyframes team-scroll {
   0% {
     transform: translateX(0%);
@@ -1386,6 +1392,14 @@ body {
     width: 100%;
     flex-wrap: wrap;
     justify-content: center;
+  }
+  .team-group {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .team-group[aria-hidden=true] {
+    display: none;
   }
 }
 .sponsors-background {

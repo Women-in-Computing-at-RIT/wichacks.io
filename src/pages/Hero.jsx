@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom';
 import { useEffect, useMemo, useState } from "react";
 import "../style/style.css";
-import WiCLogo from "../assets/wichackslogo-darker.png";
-import backgroundImage from "../assets/sleepy-widget.png";
+import WiCLogo from "../assets/wichackslogo-white.png";
+import backgroundImage from "../assets/slumberparty_flatlay.png";
 
 const WiCHacksDate = new Date("2027-02-27T12:00:00-05:00");
 
@@ -44,7 +44,7 @@ function Hero() {
                     <div className="button">Interest Form</div>
                 </a>
             </div>
-            <div className="hero-spacer"></div> {/* gives space on right so you can see widget */}
+            {/* <div className="hero-spacer"></div> gives space on right so you can see widget */}
             <div className="hero-bottom">
                 <div className="countdown" role="timer" aria-live="polite">
                     <h2>Countdown to WiCHacks 2027</h2>
