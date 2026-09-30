@@ -1,210 +1,41 @@
 .faq {
   background: white;
+  width: 80%;
+  margin: auto auto;
 
   h2 {
     color: $secondary-dark;
-    width: 80%;
     margin: 0 auto;
     padding-bottom: 20px;
   }
 }
 
 .qna {
-  width: 80%;
-  margin: 0 auto;
+  margin: auto auto;
   display: flex;
   gap: 30px;;
   align-items: stretch;
-}
-
-/* TRUE 50/50 split */
-.questions,
-.answer {
-  flex: 1 1 0;     /* each takes half */
-  min-width: 0;    /* important for flex sizing */
-  box-sizing: border-box;
-
-  min-height: clamp(520px, 70vh, 900px);
-}
-
-/* LEFT SIDE (BOOKS) */
-.questions {
-  display: flex;
   flex-direction: column;
-
-  /* stack slices perfectly */
-  justify-content: center;   /* vertically centered in the column */
-  align-items: stretch;      /* IMPORTANT: children fill full column width */
-
-  padding: 0;
-  margin: 0;
-  gap: 0;
-
-  background: none;
+  font-family: Helvetica, sans-serif;
+  margin: auto auto;
 }
 
-/* each slice button fills the column */
+.question-unit::before{
+  width: 3px;
+  border: 3px solid gray;
+}
+
 .question {
-  width: 100%;
-  border: none;
-  padding: 0;
-  margin: 0;
-  background: none;
-
-  appearance: none;
-  -webkit-appearance: none;
-  cursor: pointer;
-
-  position: relative;
-  display: block;
-
-  &:focus-visible {
-    outline: 3px solid rgba($main-dark, 0.85);
-    outline-offset: 4px;
-    border-radius: 4px;
-  }
-
-  &:focus {
-    transform: scale(1.02);
-    transition: transform 160ms ease;
-  }
-}
-
-/* image slice fills full width (THIS is the big one) */
-.book-slice {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-/* overlay text */
-.question h3 {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
-  margin: 0;
-  padding: 0 1rem;
-  pointer-events: none;
-}
-
-.question h3 .qtext {
-  max-width: 35ch;     /* character-ish limit */
-  text-align: center;
-  line-height: 1.15;
-
-  @include ms-font(20px);
-  font-weight: 700;
-  color: white;
-  text-shadow: 0 0 10px $secondary-dark;
-}
-
-/* RIGHT SIDE (ANSWER PAPER) */
-.answer {
-  background-image: url("../assets/faq/Big_Paper.png");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: contain;
-
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-
-  padding: clamp(16px, 2.5vw, 32px);
-}
-
-/* Style embedded JSX content */
-.answer p,
-.answer li {
-  width: 80%;
-  @include ms-font(24px);
-  line-height: 1.4;
-  color: $dark-text;
-  margin: 0 0 1rem 0;
-}
-
-.answer a {
-  @include ms-font(24px);
-  color: $main-dark;
-  font-weight: 700;
   text-decoration: underline;
+  width: auto;
 }
 
-/* RESPONSIVE */
-
-/* RESPONSIVE (replace your current media queries with these) */
-
-/* Switch to single column when 2-up starts feeling cramped */
-@media (max-width: 1000px) {
-  .qna {
-    width: 90%;
-    flex-direction: column;
-    gap: 0px;
-  }
-
-  .questions,
-  .answer {
-    width: 100%;
-    flex: 0 0 auto;
-    min-height: clamp(420px, 58vh, 720px);
-  }
-
-  .question h3 .qtext {
-    max-width: 32ch;
-    @include ms-font(18px);
-    font-weight: 600;
-  }
-
-  .answer {
-    background-size: contain;
-  }
-
-  .answer p,
-  .answer a {
-    font-size: 20px;
-  }
+.answer {
+  display: none;
 }
 
-/* Phones: tighten everything, keep paper readable */
-@media (max-width: 600px) {
-  .qna {
-    width: 90%;
-  }
-
-  .questions,
-  .answer {
-    min-height: 60vh;
-  }
-
-  .question h3 {
-    padding: 0 0.75rem;
-  }
-
-  .question h3 .qtext {
-    max-width: 28ch;
-    @include ms-font(16px);
-    font-weight: 600;
-  }
-
-  .answer {
-    background-size: 100% 100%;
-    background-position: center;
-  }
-
-  .answer p,
-  .answer li,
-  .answer a {
-    @include ms-font(20px);
-  }
-
-  .answer p,
-  .answer li {
-    width: 85%;
-    line-height: 1.45;
-  }
+.active {
+  display: block;
 }
 
 html,

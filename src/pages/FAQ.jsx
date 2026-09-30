@@ -2,19 +2,12 @@ import Question from "../page_components/Question";
 import { useMemo, useState } from "react";
 import "../style/style.css";
 
-import book1 from "../assets/faq/book1.png";
-import book2 from "../assets/faq/book2.png";
-import book3 from "../assets/faq/book3.png";
-import book4 from "../assets/faq/book4.png";
-import book5 from "../assets/faq/book5.png";
-import book6 from "../assets/faq/book6.png";
 
 function FAQ() {
     const qa = useMemo(
         () => [
         {
             question: "Why do we do it?",
-            bookImg: book1,
             answer: (
             <>
                 <p>
@@ -25,7 +18,6 @@ function FAQ() {
         },
         {
             question: "Who can participate in Women in Computing events?",
-            bookImg: book2,
             answer: (
             <>
                 <p>
@@ -36,7 +28,6 @@ function FAQ() {
         },
         {
             question: "Can I still participate if I haven't been to a hackathon or a lot of coding experience?",
-            bookImg: book3,
             answer: (
             <>
                 <p>
@@ -47,7 +38,6 @@ function FAQ() {
         },
         {
             question: "Can I use past projects?",
-            bookImg: book4,
             answer: (
             <p>
                 The submission of past projects is not allowed, and will be disqualified from the Hackathon.
@@ -56,17 +46,16 @@ function FAQ() {
         },
         {
             question: "Is the Hackathon in person or virtual? What if I don't have a group?",
-            bookImg: book5,
             answer: (
             <>
-                <p>The Hackathon will be in person only, at the RIT main campus. If you need a team, don't fret! We will have a team bonding session so you can find your dream team.
+                <p>
+                    The Hackathon will be in person only, at the RIT main campus. If you need a team, don't fret! We will have a team bonding session so you can find your dream team.
                 </p>
             </>
             ),
         },
         {
             question: "How does judging work?",
-            bookImg: book6,
             answer: (
             <p>
                 Our guest judges will all follow the same rubric .. you can find it{" "}
@@ -84,28 +73,24 @@ function FAQ() {
         []
     );
 
-    const [selected, setSelected] = useState(qa[0]);
+    function showAnswer(idx) {
+        console.log(qa[idx]);
+    }
+
 
     return (
         <section className="faq section">
         <h2>Frequently Asked Questions</h2>
 
         <div className="qna">
-            <div className="questions">
             {qa.map((item, idx) => (
                 <Question
                 key={idx}
-                classic={idx % 2 === 0 ? "left question" : "right question"}
                 question={item.question}
-                bgImage={item.bookImg}
-                onClickEvent={() => setSelected(item)}
+                answer={item.answer}
+                onClickEvent={() => showAnswer(idx)}
                 />
             ))}
-            </div>
-
-            <div className="answer">
-            {selected?.answer ?? <p>Select a question to see the answer.</p>}
-            </div>
         </div>
         </section>
     );
