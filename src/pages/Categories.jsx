@@ -1,32 +1,27 @@
 import { Link } from 'react-router-dom';
 import "../style/style.css";
 import CategoryBox from "../page_components/Category";
-import flower from "../assets/categories/flower.PNG";
-import widget_flower from "../assets/categories/widget-flower.png";
-import teabag from "../assets/categories/teabag.png";
-import ribbon from "../assets/categories/ribbon.png";
-import boots from "../assets/categories/boots.png";
-import watering_pail from "../assets/categories/watering-pail.png";
-import teacup from "../assets/categories/teacup.png";
-import cupcake from "../assets/categories/cupcake.PNG";
-import traver_pdf from "../assets/categories/Traver-Slide-16inx9in_Final.pdf";
+import balloon from "../assets/categories/balloon.PNG";
+import heart from "../assets/categories/heart-sunglasses.png";
+import lipgloss from "../assets/categories/lipgloss-phone.png";
+import party from "../assets/categories/party-hat.png";
+import pillows from "../assets/categories/pillows.png";
+import popcorn from "../assets/categories/popcorn.png";
 
 const past_categories = [
-    { image: widget_flower, category: "WiC: Best Women and Gender Hack", description: "Best hack that promotes women and gender minorities." },
-    { image: watering_pail, category: "WiC: Best Accessible UI/UX", description: "Best UI/UX project with an emphasis on inclusivity/accessibility."},
-    { image: teacup, category: "WiC: Best Hardware Hack", description: "Best hack which utilizes physical hardware." },
-    // { image: cupcake, category: "Widget's Wonder Hack", description: "Hackathons are about enjoying yourself! Best fun, silly project about something you enjoy." },
-    { image: boots, category: "WiC: Best Game Hack", description: "Best hack with gameplay." },
-    { image: flower, category: "WiC: Failure to Launch", description: "Best hack that didn't happen to work out in the end." },
-    { image: ribbon, category: "WiC: Fan Favorite", description: "Best hack according to hackers." },
-    // { fitClass: "teabag", image: teabag, category: "Constellation Brands: Digital Meets Reality", description: "Create a digital experience that interacts with the physical world using movement, light, or sound." },
+    { image: balloon, category: "WiC: Best Women and Gender Hack", description: "Best hack that promotes women and gender minorities." },
+    { image: heart, category: "WiC: Best Accessible UI/UX", description: "Best UI/UX project with an emphasis on inclusivity/accessibility." },
+    { image: lipgloss, category: "WiC: Best Hardware Hack", description: "Best hack which utilizes physical hardware." },
+    { image: party, category: "WiC: Best Game Hack", description: "Best hack with gameplay." },
+    { image: pillows, category: "WiC: Failure to Launch", description: "Best hack that didn't happen to work out in the end." },
+    { image: popcorn, category: "WiC: Fan Favorite", description: "Best hack according to hackers." },
 ];
 
 // map category boxes here
 function Categories() {
     return (
         <div className="categories-background section">
-            <div className ="categories">
+            <div className="categories">
                 <h2>2026 Categories</h2>
                 <div className="categories-container">
                     {past_categories.map((cat, index) => (

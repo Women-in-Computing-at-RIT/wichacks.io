@@ -73,10 +73,6 @@ function FAQ() {
         []
     );
 
-    function showAnswer(idx) {
-        console.log(qa[idx]);
-    }
-
 
     return (
         <section className="faq section">
@@ -88,7 +84,6 @@ function FAQ() {
                 key={idx}
                 question={item.question}
                 answer={item.answer}
-                onClickEvent={() => showAnswer(idx)}
                 />
             ))}
         </div>

@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useEffect, useMemo, useState } from "react";
 import "../style/style.css";
-import WiCLogo from "../assets/wichackslogo-white.png";
+import WiCLogo from "../assets/hero-logo.png";
 import backgroundImage from "../assets/slumberparty_flatlay.png";
 
 const WiCHacksDate = new Date("2027-02-27T12:00:00-05:00");

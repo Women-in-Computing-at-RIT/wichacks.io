@@ -1,10 +1,9 @@
+import "../style/style.css";
 
-function Question({ question, answer, onClickEvent}) {
+function Question({ question, answer}) {
     return (
         <div className="question-unit">
-            <button type="button" className="question" onClick={onClickEvent}>
-            <h3>{question} :</h3>
-            </button>
+            <h3 className="question">{question}:</h3>
             <p className="answer">
                 {answer}
             </p>

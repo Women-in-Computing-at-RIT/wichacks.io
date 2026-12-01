@@ -368,6 +368,9 @@ section {
   justify-content: center;
   align-items: center;
 }
+.hero-top img {
+  max-width: 1000px;
+}
 
 .hero-devpost-link::before {
   content: "";
@@ -868,9 +871,9 @@ html, body {
   font-size: 18px;
   font-weight: 400;
   font-family: "Montserrat", sans-serif;
-  text-align: left;
+  text-align: center;
   font-weight: 400;
-  margin: 0 0 5px 0;
+  margin: 15px 0 5px 0;
   color: #3B3C74;
 }
 .categories p strong {
@@ -1249,18 +1252,24 @@ html, body {
   margin: auto auto;
 }
 
-.question-unit::before {
-  width: 3px;
-  border: 3px solid gray;
-}
-
 .question {
   text-decoration: underline;
-  width: auto;
 }
 
 .answer {
-  display: none;
+  position: relative;
+  padding: 10px;
+  padding-left: 20px;
+}
+
+.answer::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10%;
+  height: 80%;
+  width: 3px;
+  background-color: lightgray;
 }
 
 .active {

@@ -20,18 +20,24 @@
   margin: auto auto;
 }
 
-.question-unit::before{
-  width: 3px;
-  border: 3px solid gray;
-}
-
 .question {
   text-decoration: underline;
-  width: auto;
 }
 
 .answer {
-  display: none;
+  position: relative;
+  padding: 10px;
+  padding-left: 20px;
+}
+
+.answer::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10%;
+  height: 80%;
+  width: 3px;
+  background-color: lightgray;
 }
 
 .active {
