@@ -4,9 +4,9 @@ function Question({ question, answer}) {
     return (
         <div className="question-unit">
             <h3 className="question">{question}:</h3>
-            <p className="answer">
+            <div className="answer">
                 {answer}
-            </p>
+            </div>
         </div>
     );
 }

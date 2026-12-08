@@ -39,10 +39,10 @@ function Hero() {
                 <img src={WiCLogo} alt="WiCHacks Logo" />
             </div>
             <div className="hero-devpost-link">
-                <h3>Interested in WiCHacks 2027?</h3>
-                <a href="https://forms.gle/FuqoB6B4Eox3cesW9" target="_blank" rel="noopener noreferrer">
-                    <div className="button">Interest Form</div>
-                </a>
+                <h3>Feburary 27-28, 2027</h3>
+                <span>
+                    <div className="button">Registration Coming Soon</div>
+                </span>
             </div>
             {/* <div className="hero-spacer"></div> gives space on right so you can see widget */}
             <div className="hero-bottom">

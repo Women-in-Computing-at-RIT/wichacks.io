@@ -33,16 +33,18 @@
 }
 
 .sponsors-row {
-    width: 90%;
+    width: 43%;
     display: flex;
-    justify-content: center;
+    justify-content: space-evenly;
     align-items: center;
-    margin: 20px auto;
+    transform: translate(-13%, 300%);
     gap: 0rem;
     flex-wrap: nowrap;
+    position: absolute;
+    z-index: 10;
 
     img {
-        max-width: 300px;
+        max-width: 150px;
         object-fit: contain;
         margin-bottom: -20px;
 
@@ -82,10 +84,23 @@
     }
 }
 
+.sponsors-content{
+    display: flex;
+    justify-content: center;
+}
+
+.sponsor-image{
+    width: 80vw;
+    position: relative;
+    margin: auto auto;
+    object-fit: contain;
+    z-index: 0;
+}
+
 .sponsors-text{
     max-width: 80%;
     margin: 0 auto;
-    margin-top: 80px;
+    margin-top: 20px;
 }
 
 .sponsors-container {
@@ -102,7 +117,7 @@
     margin-right: auto;
 
     img {
-        max-width: 300px;
+        max-width: 400px;
         object-fit: contain;
 
         &:hover {
@@ -154,16 +169,26 @@
 @media (max-width: 800px) {
     .sponsors-container {
         img {
-            max-width: 250px;
+            max-width: 150px;
         }
+    }
+    .sponsors-row img {
+        max-width: 100px;
+        margin: 0 auto;
+        display: block;
     }
 }
 
 @media (max-width: 600px) {
     .sponsors-container {
         img {
-            max-width: 200px;
+            max-width: 70px;
         }
+    }
+    .sponsors-row img {
+        max-width: 70px;
+        margin: 0 auto;
+        display: block;
     }
 }
 
@@ -172,6 +197,7 @@
         p {
             @include ms-font(16px);
         }
+        
     }
 
     .sponsors-container {
@@ -182,20 +208,17 @@
 
     .sponsors-container img {
         width: 100%;
-        max-width: 400px;
+        max-width: 100px;
         margin: 0 auto;
         display: block;
     }
 
     .sponsors-row {
         flex-wrap: wrap;
-        width: 100%;
-        justify-content: center;
     }
 
     .sponsors-row img {
-        width: 70%;
-        max-width: 260px;
+        max-width: 50px;
         margin: 0 auto;
         display: block;
     }

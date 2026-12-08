@@ -1,31 +1,15 @@
 import "../style/style.css";
-import capitalone from "../assets/sponsors/capitalone.png";
-import csl from "../assets/sponsors/csl.png";
-import kodak from "../assets/sponsors/kodak.png";
-import mandt from "../assets/sponsors/m&t.png";
-import mindex from "../assets/sponsors/mindex.png";
-import magic from "../assets/sponsors/magic.png";
-import mlh from "../assets/sponsors/mlh.png";
-import sg from "../assets/sponsors/student-gov.png";
-import wegmans from "../assets/sponsors/wegmans.png";
-import pure from "../assets/sponsors/pure.png";
-import poppi from "../assets/sponsors/poppi.png";
+import mlh from "../assets/sponsors/mlh.svg";
+import pure from "../assets/sponsors/pure-buttons.png";
+import phone from "../assets/sponsors/slide-phone.png";
+
 
 const sponsors = [
-    { label: "CSL", image: csl, link: "https://www.csl.com/careers/early-careers-at-csl" },
-    { label: "M and T Tech", image: mandt},
-    { label: "Capital One", image: capitalone, link: "https://www.capitalonecareers.com/students" },
-    { label: "Kodak", image: kodak},
-    { label: "Mindex", image: mindex},
-    { label: "Magic Spell Studios", image: magic },
     { label: "Major League Hacking",image: mlh },
-    { label: "RIT Student Government", image: sg },
-    { label: "Poppi", image: poppi },
-    { label: "Wegmans", image: wegmans },
-    { label: "Pure", image: pure },
+    { label: "Pure Buttons", image: pure },
 ];
 
-const sponsor_rows = [1, 4, 3, 3];
+const sponsor_rows = [2];
 
 function chunk_sponsors(list, row_sizes) {
     let result = [];
@@ -48,8 +32,9 @@ function Sponsors() {
         <div className="sponsors-background section">
             <div className="sponsors">
                 <div className="sponsors-text">
-                    <h2>2026 Sponsors</h2>
+                    <h2>2027 Sponsors</h2>
                 </div>
+                <div className="sponsors-content">
                 {rows.map((row, rowIndex) => (
                     <div className="sponsors-row" key={rowIndex}>
                         {row.map((sponsor, index) => {
@@ -81,6 +66,8 @@ function Sponsors() {
                         })}
                     </div>
                 ))}
+                    <img src={phone} alt="" className="sponsor-image" />
+                </div>
                 <div className="sponsors-text">
                     <div className="new-sponsors">
                         <p><strong>Is your company interested in sponsoring WiCHacks?</strong> &nbsp; Please email <a href="mailto:wichacks@rit.edu">wichacks@rit.edu</a> or view our <a href={`${import.meta.env.BASE_URL}2027WiCHacksSponsorshipPacket.pdf`}>2027 information packet</a>.</p>
