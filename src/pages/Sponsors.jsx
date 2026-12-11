@@ -29,8 +29,8 @@ function chunk_sponsors(list, row_sizes) {
 function Sponsors() {
     const rows = chunk_sponsors(sponsors, sponsor_rows);
     return (
-        <div className="sponsors-background section">
-            <div className="sponsors">
+        <div className="sponsors-background">
+            <div className="sponsors section">
                 <div className="sponsors-text">
                     <h2>2027 Sponsors</h2>
                 </div>

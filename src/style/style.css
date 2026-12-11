@@ -654,7 +654,10 @@ html, body {
     order: -1;
   }
 }
-@media (max-width: 520px) {
+@media (max-width: 500px) {
+  .about .description {
+    width: 90%;
+  }
   .about-left p {
     font-size: 15px;
     font-weight: 400;
@@ -862,6 +865,9 @@ html, body {
   }
 }
 @media (max-width: 500px) {
+  .categories {
+    max-width: 90%;
+  }
   .categories-container {
     grid-template-columns: repeat(1, 1fr);
   }
@@ -896,7 +902,7 @@ html, body {
   color: white;
 }
 .schedule .schedule-background {
-  max-width: 80%;
+  width: 80%;
   margin: 0 auto;
 }
 .schedule .schedule-boxes {
@@ -1017,6 +1023,9 @@ html, body {
 }
 
 @media (max-width: 500px) {
+  .schedule .schedule-background {
+    width: 90%;
+  }
   .schedule-block {
     min-width: 300px;
     max-width: 400px;
@@ -1089,6 +1098,11 @@ body {
   overflow-x: clip;
 }
 
+@media (max-width: 500px) {
+  .faq {
+    width: 90%;
+  }
+}
 .team {
   background: #70499F;
 }
@@ -1189,7 +1203,10 @@ body {
     height: 180px;
   }
 }
-@media (max-width: 520px) {
+@media (max-width: 500px) {
+  .team-inner {
+    width: 90%;
+  }
   .team-member {
     padding: 14px;
     margin: 10px;
@@ -1223,8 +1240,11 @@ body {
   background: white;
 }
 
+.sponsors {
+  width: 80%;
+  margin: auto auto;
+}
 .sponsors h2 {
-  margin-top: -60px;
   color: #3B3C74;
 }
 .sponsors p {
@@ -1315,7 +1335,6 @@ body {
 .sponsor-image {
   width: 80vw;
   position: relative;
-  margin: auto auto;
   -o-object-fit: contain;
      object-fit: contain;
   z-index: 0;
@@ -1324,7 +1343,6 @@ body {
 .sponsors-text {
   max-width: 80%;
   margin: 0 auto;
-  margin-top: 20px;
 }
 
 .sponsors-container {
@@ -1404,6 +1422,9 @@ body {
   }
 }
 @media (max-width: 500px) {
+  .sponsors {
+    width: 90%;
+  }
   .sponsors p {
     font-size: 16px;
     font-weight: 400;
@@ -1430,7 +1451,6 @@ body {
   }
   .sponsors-text {
     max-width: 100%;
-    margin-top: 40px;
   }
 }
 @media (prefers-reduced-motion: reduce) {

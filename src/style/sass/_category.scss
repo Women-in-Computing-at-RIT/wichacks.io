@@ -191,6 +191,9 @@
 }
 
 @media (max-width: 500px) {
+    .categories {
+        max-width: 90%;
+    }
     .categories-container {
         grid-template-columns: repeat(1, 1fr);
     }

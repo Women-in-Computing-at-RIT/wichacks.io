@@ -2,8 +2,9 @@
     background: white;
 }
 .sponsors {
+    width: 80%;
+    margin: auto auto;
     h2 {
-        margin-top: -60px;
         color: $secondary-dark;
     }
     p {
@@ -92,7 +93,6 @@
 .sponsor-image{
     width: 80vw;
     position: relative;
-    margin: auto auto;
     object-fit: contain;
     z-index: 0;
 }
@@ -100,7 +100,6 @@
 .sponsors-text{
     max-width: 80%;
     margin: 0 auto;
-    margin-top: 20px;
 }
 
 .sponsors-container {
@@ -194,6 +193,7 @@
 
 @media (max-width: 500px) {
     .sponsors {
+        width: 90%;
         p {
             @include ms-font(16px);
         }
@@ -225,7 +225,6 @@
 
     .sponsors-text {
         max-width: 100%;
-        margin-top: 40px;
     }
 }
 

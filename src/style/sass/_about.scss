@@ -112,7 +112,10 @@
     }
 }
 
-@media (max-width: 520px) {
+@media (max-width: 500px) {
+    .about .description {
+        width: 90%;
+    }
     .about-left p {
         @include ms-font(15px);
     }

@@ -6,7 +6,7 @@
     }
 
     .schedule-background {
-        max-width: 80%;
+        width: 80%;
         margin: 0 auto;
     }
 
@@ -127,6 +127,9 @@
 }
 
 @media (max-width: 500px) {
+    .schedule .schedule-background {
+        width: 90%;
+    }
     .schedule-block {
         min-width: 300px;
         max-width: 400px;

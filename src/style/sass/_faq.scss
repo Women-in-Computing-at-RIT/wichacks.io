@@ -48,3 +48,9 @@ html,
 body {
   overflow-x: clip;
 }
+
+@media (max-width: 500px) {
+  .faq {
+    width: 90%;
+  }
+}
